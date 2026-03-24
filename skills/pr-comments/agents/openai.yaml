@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Comments"
+  short_description: "Fetch and triage GitHub PR review comments"
+  default_prompt: "Fetch unattended PR review comments and recommend address or skip for each comment."

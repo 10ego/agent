@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Review"
+  short_description: "Post final GitHub PR review comment responses"
+  default_prompt: "After fixes are complete, draft and post concise replies for addressed PR review comments."
